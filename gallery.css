@@ -47,6 +47,7 @@ main { padding: 1.25rem 0 3rem; }
 .filters label { display: grid; gap: .2rem; font-weight: 650; }
 input, select, button { font: inherit; min-height: 2.55rem; color: var(--ink); background: var(--surface); border: 1px solid var(--edge); border-radius: .33rem; padding: .35rem .65rem; }
 input, select { min-width: 0; width: 100%; }
+input::placeholder { color: var(--muted); opacity: 1; }
 button { cursor: pointer; }
 button:hover { border-color: var(--accent); }
 #theme { width: auto; min-height: 2.25rem; }
@@ -74,7 +75,11 @@ footer { padding: 1.25rem 0 2.5rem; border-top: 1px solid var(--edge); color: va
 footer p { margin: .35rem 0; }
 @media (max-width: 34rem) {
   main, .header-inner, footer { width: calc(100% - 1.25rem); }
-  .filters { grid-template-columns: 1fr; }
+  .header-inner { padding-bottom: 1.25rem; }
+  nav, nav div { gap: .5rem; }
+  h1 { margin-top: .9rem; }
+  .filters { grid-template-columns: 1fr; gap: .55rem; padding: .7rem; }
+  .shelf { margin-top: 1.5rem; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
   dl { display: block; }
   dd { margin: 0 0 .65rem; }
