@@ -1,0 +1,24 @@
+{
+  "id": "pc-0022",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Accommodation_Home_Buildings/Dialogs/talking about flat accessories",
+  "original_format": "TIFF",
+  "category": "Accommodation / Home / Buildings",
+  "subject": "Talking about flat accessories",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Accommodation_Home_Buildings/Dialogs/talking about flat accessories.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1310,
+  "height": 728,
+  "png": "images/png/pc-0022.png",
+  "thumbnail": "images/thumb/pc-0022.png",
+  "original": "images/original/pc-0022.tif"
+}

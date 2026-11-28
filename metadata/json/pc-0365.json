@@ -1,0 +1,24 @@
+{
+  "id": "pc-0365",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Health and Safety_Medical/Dialogs_Activities/Going to see a doctor/mother&boy going to hospital",
+  "original_format": "TIFF",
+  "category": "Health and medicine",
+  "subject": "Mother&boy going to hospital",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Health and Safety_Medical/Dialogs_Activities/Going to see a doctor/mother&boy going to hospital.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1106,
+  "height": 686,
+  "png": "images/png/pc-0365.png",
+  "thumbnail": "images/thumb/pc-0365.png",
+  "original": "images/original/pc-0365.tif"
+}

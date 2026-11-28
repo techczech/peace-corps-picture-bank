@@ -1,0 +1,24 @@
+{
+  "id": "pc-0227",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Family/People/african family tree in French",
+  "original_format": "TIFF",
+  "category": "Family",
+  "subject": "African family tree in French",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Family/People/african family tree in French.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "",
+  "width": 3095,
+  "height": 4164,
+  "png": "images/png/pc-0227.png",
+  "thumbnail": "images/thumb/pc-0227.png",
+  "original": "images/original/pc-0227.tif"
+}

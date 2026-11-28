@@ -1,0 +1,24 @@
+{
+  "id": "pc-0228",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Family/Activities/around family table",
+  "original_format": "TIFF",
+  "category": "Family",
+  "subject": "Around family table",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Family/Activities/around family table.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1110,
+  "height": 918,
+  "png": "images/png/pc-0228.png",
+  "thumbnail": "images/thumb/pc-0228.png",
+  "original": "images/original/pc-0228.tif"
+}

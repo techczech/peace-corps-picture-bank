@@ -1,0 +1,24 @@
+{
+  "id": "pc-0485",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Personal-Introduction_Meetings/woman & man shaking hands",
+  "original_format": "TIFF",
+  "category": "Greetings and introductions",
+  "subject": "Woman & man shaking hands",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Personal-Introduction_Meetings/woman & man shaking hands.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 850,
+  "height": 750,
+  "png": "images/png/pc-0485.png",
+  "thumbnail": "images/thumb/pc-0485.png",
+  "original": "images/original/pc-0485.tif"
+}

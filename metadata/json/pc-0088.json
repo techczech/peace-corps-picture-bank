@@ -1,0 +1,24 @@
+{
+  "id": "pc-0088",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Clothing/Dialogs_Activities/In a clothing store",
+  "original_format": "TIFF",
+  "category": "Clothing",
+  "subject": "In a clothing store",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Clothing/Dialogs_Activities/In a clothing store.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "Matched to artwork in the Czech Peace Corps textbook Česky s Jimem a Annou (image282.jpeg). The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1561,
+  "height": 995,
+  "png": "images/png/pc-0088.png",
+  "thumbnail": "images/thumb/pc-0088.png",
+  "original": "images/original/pc-0088.tif"
+}

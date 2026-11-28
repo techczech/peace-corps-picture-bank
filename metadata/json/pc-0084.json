@@ -1,0 +1,24 @@
+{
+  "id": "pc-0084",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Clothing/Objects/handbag 3",
+  "original_format": "TIFF",
+  "category": "Clothing",
+  "subject": "Handbag 3",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Clothing/Objects/handbag 3.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "",
+  "width": 216,
+  "height": 192,
+  "png": "images/png/pc-0084.png",
+  "thumbnail": "images/thumb/pc-0084.png",
+  "original": "images/original/pc-0084.tif"
+}

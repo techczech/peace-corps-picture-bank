@@ -1,0 +1,24 @@
+{
+  "id": "pc-0194",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Daily routines/Activities/going to work in the morning",
+  "original_format": "TIFF",
+  "category": "Daily routines",
+  "subject": "Going to work in the morning",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Daily routines/Activities/going to work in the morning.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "",
+  "width": 2837,
+  "height": 3104,
+  "png": "images/png/pc-0194.png",
+  "thumbnail": "images/thumb/pc-0194.png",
+  "original": "images/original/pc-0194.tif"
+}

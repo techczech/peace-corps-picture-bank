@@ -1,0 +1,10 @@
+# Peace Corps picture bank
+
+> Line drawings from Peace Corps language-training CD-ROMs from the 1990s.
+
+- [Collection, provenance and rights](https://github.com/techczech/peace-corps-picture-bank)
+- [Gallery](https://techczech.github.io/peace-corps-picture-bank/)
+- [Collection metadata in JSON](https://techczech.github.io/peace-corps-picture-bank/collection.json)
+- [Collection metadata in CSV](https://techczech.github.io/peace-corps-picture-bank/collection.csv)
+- [Held-back inventory](https://techczech.github.io/peace-corps-picture-bank/held-back.csv)
+- [CC0 1.0 legal code](https://techczech.github.io/peace-corps-picture-bank/LICENSE)

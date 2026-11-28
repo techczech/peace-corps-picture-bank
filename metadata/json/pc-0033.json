@@ -1,0 +1,24 @@
+{
+  "id": "pc-0033",
+  "disc": "Pictures - Language",
+  "original_path": "2 Grammar_Reference Pictures/Adjectives/Descriptions of People/diligent 1.TIF",
+  "original_format": "TIFF",
+  "category": "Adjectives",
+  "subject": "Diligent 1",
+  "source_country": "",
+  "source_kit": "Pictures - Language",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "2 Grammar_Reference Pictures/Adjectives/diligent 1.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 794,
+  "height": 656,
+  "png": "images/png/pc-0033.png",
+  "thumbnail": "images/thumb/pc-0033.png",
+  "original": "images/original/pc-0033.tif"
+}

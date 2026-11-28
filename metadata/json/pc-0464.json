@@ -1,0 +1,24 @@
+{
+  "id": "pc-0464",
+  "disc": "Pictures - Language",
+  "original_path": "1 Competency_Topic Pictures/Personal-Introduction_Meetings/Meeting family & friends_house/man Introduces Himself.PCT",
+  "original_format": "PICT",
+  "category": "Greetings and introductions",
+  "subject": "Man Introduces Himself",
+  "source_country": "",
+  "source_kit": "Pictures - Language",
+  "duplicates": [
+    {
+      "disc": "LCRK CD",
+      "path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Personal-Introduction_Meetings/Meeting family & friends_house/man Introduces Himself",
+      "format": "PICT",
+      "match": "Visual match in Czech textbook concordance"
+    }
+  ],
+  "notes": "Matched to artwork in the Czech Peace Corps textbook Česky s Jimem a Annou (image32.png). PNG recovered from the QuickDraw PICT file.",
+  "width": 632,
+  "height": 500,
+  "png": "images/png/pc-0464.png",
+  "thumbnail": "images/thumb/pc-0464.png",
+  "original": ""
+}

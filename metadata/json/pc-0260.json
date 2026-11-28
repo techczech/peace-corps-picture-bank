@@ -1,0 +1,24 @@
+{
+  "id": "pc-0260",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Food_Shopping/Dialogs/boy&girl about food",
+  "original_format": "TIFF",
+  "category": "Food and shopping",
+  "subject": "Boy&girl about food",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Food_Shopping/Dialogs/boy&girl about food.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "",
+  "width": 1900,
+  "height": 465,
+  "png": "images/png/pc-0260.png",
+  "thumbnail": "images/thumb/pc-0260.png",
+  "original": "images/original/pc-0260.tif"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "pc-0264",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Food_Shopping/Buying food & Shopping/buying fish",
+  "original_format": "TIFF",
+  "category": "Food and shopping",
+  "subject": "Buying fish",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Food_Shopping/Buying food & Shopping/buying fish.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1092,
+  "height": 796,
+  "png": "images/png/pc-0264.png",
+  "thumbnail": "images/thumb/pc-0264.png",
+  "original": "images/original/pc-0264.tif"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "pc-0458",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Personal-Introduction_Meetings/Apology/I don't understand 1",
+  "original_format": "TIFF",
+  "category": "Greetings and introductions",
+  "subject": "I don't understand 1",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Personal-Introduction_Meetings/Apology/I don't understand 1.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "Matched to artwork in the Czech Peace Corps textbook Česky s Jimem a Annou (image182.png). The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 687,
+  "height": 594,
+  "png": "images/png/pc-0458.png",
+  "thumbnail": "images/thumb/pc-0458.png",
+  "original": "images/original/pc-0458.tif"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "pc-0672",
+  "disc": "Pictures - Language",
+  "original_path": "1 Competency_Topic Pictures/Time_Weather/Objects/time 2,20.TIF",
+  "original_format": "TIFF",
+  "category": "Time and weather",
+  "subject": "Time 2,20",
+  "source_country": "",
+  "source_kit": "Pictures - Language",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Time_Weather/Objects/time 2.20.1.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    },
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Time_Weather/Objects/time 2.20.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "",
+  "width": 1648,
+  "height": 1095,
+  "png": "images/png/pc-0672.png",
+  "thumbnail": "images/thumb/pc-0672.png",
+  "original": "images/original/pc-0672.tif"
+}

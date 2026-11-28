@@ -1,0 +1,24 @@
+{
+  "id": "pc-0037",
+  "disc": "Pictures - Language",
+  "original_path": "2 Grammar_Reference Pictures/Adjectives/Descriptions of People/multiple personalities.TIF",
+  "original_format": "TIFF",
+  "category": "Adjectives",
+  "subject": "Multiple personalities",
+  "source_country": "",
+  "source_kit": "Pictures - Language",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "2 Grammar_Reference Pictures/Adjectives/multiple personalities.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1300,
+  "height": 390,
+  "png": "images/png/pc-0037.png",
+  "thumbnail": "images/thumb/pc-0037.png",
+  "original": "images/original/pc-0037.tif"
+}

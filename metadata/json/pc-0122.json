@@ -1,0 +1,24 @@
+{
+  "id": "pc-0122",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Clothing/Objects/winter hat & scarf",
+  "original_format": "TIFF",
+  "category": "Clothing",
+  "subject": "Winter hat & scarf",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Clothing/Objects/winter hat & scarf.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 666,
+  "height": 675,
+  "png": "images/png/pc-0122.png",
+  "thumbnail": "images/thumb/pc-0122.png",
+  "original": "images/original/pc-0122.tif"
+}

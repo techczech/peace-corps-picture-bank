@@ -1,0 +1,24 @@
+{
+  "id": "pc-0145",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Community_Leisure time_Sports/Activities/Playing Games/baseball",
+  "original_format": "TIFF",
+  "category": "Leisure and sport",
+  "subject": "Baseball",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Community_Leisure time_Sports/Activities/Playing Games/baseball.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1300,
+  "height": 656,
+  "png": "images/png/pc-0145.png",
+  "thumbnail": "images/thumb/pc-0145.png",
+  "original": "images/original/pc-0145.tif"
+}

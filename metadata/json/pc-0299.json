@@ -1,0 +1,24 @@
+{
+  "id": "pc-0299",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Food_Shopping/Objects/Drinks/orange juice",
+  "original_format": "TIFF",
+  "category": "Food and shopping",
+  "subject": "Orange juice",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Food_Shopping/Objects/Drinks/orange juice.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 840,
+  "height": 672,
+  "png": "images/png/pc-0299.png",
+  "thumbnail": "images/thumb/pc-0299.png",
+  "original": "images/original/pc-0299.tif"
+}

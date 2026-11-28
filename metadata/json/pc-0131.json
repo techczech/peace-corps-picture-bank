@@ -1,0 +1,36 @@
+{
+  "id": "pc-0131",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Communications (PO, phone)/Dialogs_Activities/phone-emergency-fire",
+  "original_format": "TIFF",
+  "category": "Post and telephone",
+  "subject": "Phone-emergency-fire",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "LCRK CD",
+      "path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Communications (PO, phone)/Dialogs_Activities/phone-emergency-hospital",
+      "format": "TIFF",
+      "match": "Exact decoded-pixel match"
+    },
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Communications (PO, phone)/Dialogs_Activities/phone-emergency-fire.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    },
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Communications (PO, phone)/Dialogs_Activities/phone-emergency-hospital.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1346,
+  "height": 914,
+  "png": "images/png/pc-0131.png",
+  "thumbnail": "images/thumb/pc-0131.png",
+  "original": "images/original/pc-0131.tif"
+}

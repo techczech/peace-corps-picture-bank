@@ -1,0 +1,24 @@
+{
+  "id": "pc-0315",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Food_Shopping/People Eating_Drinking/thinking about food and drink",
+  "original_format": "TIFF",
+  "category": "Food and shopping",
+  "subject": "Thinking about food and drink",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Food_Shopping/People Eating_Drinking/thinking about food and drink.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "",
+  "width": 3131,
+  "height": 3381,
+  "png": "images/png/pc-0315.png",
+  "thumbnail": "images/thumb/pc-0315.png",
+  "original": "images/original/pc-0315.tif"
+}

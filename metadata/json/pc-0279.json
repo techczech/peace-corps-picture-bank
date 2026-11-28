@@ -1,0 +1,24 @@
+{
+  "id": "pc-0279",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Food_Shopping/Eating in a restaurant/food and drinks on menu",
+  "original_format": "TIFF",
+  "category": "Food and shopping",
+  "subject": "Food and drinks on menu",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Food_Shopping/Eating in a restaurant/food and drinks on menu.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1204,
+  "height": 1382,
+  "png": "images/png/pc-0279.png",
+  "thumbnail": "images/thumb/pc-0279.png",
+  "original": "images/original/pc-0279.tif"
+}

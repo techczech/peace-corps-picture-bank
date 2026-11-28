@@ -1,0 +1,24 @@
+{
+  "id": "pc-0060",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Agriculture&village/boys carrying boxes to village",
+  "original_format": "TIFF",
+  "category": "Agriculture&village",
+  "subject": "Boys carrying boxes to village",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Agriculture&village/boys carrying boxes to village.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1280,
+  "height": 806,
+  "png": "images/png/pc-0060.png",
+  "thumbnail": "images/thumb/pc-0060.png",
+  "original": "images/original/pc-0060.tif"
+}

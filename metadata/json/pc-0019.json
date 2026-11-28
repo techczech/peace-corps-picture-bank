@@ -1,0 +1,24 @@
+{
+  "id": "pc-0019",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Accommodation_Home_Buildings/Places-Rooms/room(small,w_rug,cabinet,windo)",
+  "original_format": "TIFF",
+  "category": "Accommodation / Home / Buildings",
+  "subject": "Room(small,w rug,cabinet,windo)",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Accommodation_Home_Buildings/Places-Rooms/room(small,w_rug,cabinet,windo).TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "",
+  "width": 580,
+  "height": 612,
+  "png": "images/png/pc-0019.png",
+  "thumbnail": "images/thumb/pc-0019.png",
+  "original": "images/original/pc-0019.tif"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "pc-0290",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Food_Shopping/Objects/items for breakfast",
+  "original_format": "TIFF",
+  "category": "Food and shopping",
+  "subject": "Items for breakfast",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Food_Shopping/Objects/items for breakfast.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 488,
+  "height": 362,
+  "png": "images/png/pc-0290.png",
+  "thumbnail": "images/thumb/pc-0290.png",
+  "original": "images/original/pc-0290.tif"
+}

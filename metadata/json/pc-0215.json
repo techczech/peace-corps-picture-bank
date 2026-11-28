@@ -1,0 +1,24 @@
+{
+  "id": "pc-0215",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Daily routines/Activities/waking up",
+  "original_format": "TIFF",
+  "category": "Daily routines",
+  "subject": "Waking up",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Daily routines/Activities/waking up.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1465,
+  "height": 1015,
+  "png": "images/png/pc-0215.png",
+  "thumbnail": "images/thumb/pc-0215.png",
+  "original": "images/original/pc-0215.tif"
+}

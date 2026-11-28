@@ -1,0 +1,24 @@
+{
+  "id": "pc-0134",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Communications (PO, phone)/Dialogs_Activities/telephone call about a trip",
+  "original_format": "TIFF",
+  "category": "Post and telephone",
+  "subject": "Telephone call about a trip",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Communications (PO, phone)/Dialogs_Activities/telephone call about a trip.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1184,
+  "height": 785,
+  "png": "images/png/pc-0134.png",
+  "thumbnail": "images/thumb/pc-0134.png",
+  "original": "images/original/pc-0134.tif"
+}

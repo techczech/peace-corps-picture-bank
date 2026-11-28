@@ -1,0 +1,24 @@
+{
+  "id": "pc-0319",
+  "disc": "Pictures - Language",
+  "original_path": "1 Competency_Topic Pictures/Food_Shopping/Buying food & Shopping/Going shopping/This is Milk.PCT",
+  "original_format": "PICT",
+  "category": "Food and shopping",
+  "subject": "This is Milk",
+  "source_country": "",
+  "source_kit": "Pictures - Language",
+  "duplicates": [
+    {
+      "disc": "LCRK CD",
+      "path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Food_Shopping/Buying food & Shopping/Going shopping/This is Milk",
+      "format": "PICT",
+      "match": "Visual match in Czech textbook concordance"
+    }
+  ],
+  "notes": "Matched to artwork in the Czech Peace Corps textbook Česky s Jimem a Annou (image47.png). PNG recovered from the QuickDraw PICT file.",
+  "width": 627,
+  "height": 496,
+  "png": "images/png/pc-0319.png",
+  "thumbnail": "images/thumb/pc-0319.png",
+  "original": ""
+}

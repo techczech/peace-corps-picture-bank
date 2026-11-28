@@ -1,0 +1,24 @@
+{
+  "id": "pc-0224",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Daily routines/Activities/woman washing clothes in river",
+  "original_format": "TIFF",
+  "category": "Daily routines",
+  "subject": "Woman washing clothes in river",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Daily routines/Activities/woman washing clothes in river.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1203,
+  "height": 603,
+  "png": "images/png/pc-0224.png",
+  "thumbnail": "images/thumb/pc-0224.png",
+  "original": "images/original/pc-0224.tif"
+}

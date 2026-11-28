@@ -1,0 +1,24 @@
+{
+  "id": "pc-0125",
+  "disc": "Pictures - Language",
+  "original_path": "1 Competency_Topic Pictures/Communications (PO, phone)/Dialogs_Activities/Here're Your Stamps.PCT",
+  "original_format": "PICT",
+  "category": "Post and telephone",
+  "subject": "Here're Your Stamps",
+  "source_country": "",
+  "source_kit": "Pictures - Language",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Communications (PO, phone)/Dialogs_Activities/Here're Your Stamps-rev.PCT",
+      "format": "PICT",
+      "match": "Horizontally reversed source variant"
+    }
+  ],
+  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "width": 628,
+  "height": 495,
+  "png": "images/png/pc-0125.png",
+  "thumbnail": "images/thumb/pc-0125.png",
+  "original": ""
+}

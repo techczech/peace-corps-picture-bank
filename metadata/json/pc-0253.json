@@ -1,0 +1,24 @@
+{
+  "id": "pc-0253",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Food_Shopping/Buying food & Shopping/at a department store",
+  "original_format": "TIFF",
+  "category": "Food and shopping",
+  "subject": "At a department store",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Food_Shopping/Buying food & Shopping/at a department store.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1332,
+  "height": 846,
+  "png": "images/png/pc-0253.png",
+  "thumbnail": "images/thumb/pc-0253.png",
+  "original": "images/original/pc-0253.tif"
+}

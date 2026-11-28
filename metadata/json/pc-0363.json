@@ -1,0 +1,24 @@
+{
+  "id": "pc-0363",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Health and Safety_Medical/Dialogs_Activities/man-woman-baby getting weighed",
+  "original_format": "TIFF",
+  "category": "Health and medicine",
+  "subject": "Man-woman-baby getting weighed",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Health and Safety_Medical/Dialogs_Activities/man-woman-baby getting weighed.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1362,
+  "height": 951,
+  "png": "images/png/pc-0363.png",
+  "thumbnail": "images/thumb/pc-0363.png",
+  "original": "images/original/pc-0363.tif"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "pc-0170",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Community_Leisure time_Sports/Dialogs/Theater, cinema, concert/singer at a concert",
+  "original_format": "TIFF",
+  "category": "Leisure and sport",
+  "subject": "Singer at a concert",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Community_Leisure time_Sports/Dialogs/Theater, cinema, concert/singer at a concert.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1422,
+  "height": 891,
+  "png": "images/png/pc-0170.png",
+  "thumbnail": "images/thumb/pc-0170.png",
+  "original": "images/original/pc-0170.tif"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "pc-0001",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Accommodation_Home_Buildings/Objects-Furniture/african house (outside&inside)",
+  "original_format": "TIFF",
+  "category": "Accommodation / Home / Buildings",
+  "subject": "African house (outside&inside)",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Accommodation_Home_Buildings/Objects-Furniture/african house (outside&inside).TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "",
+  "width": 3041,
+  "height": 2834,
+  "png": "images/png/pc-0001.png",
+  "thumbnail": "images/thumb/pc-0001.png",
+  "original": "images/original/pc-0001.tif"
+}

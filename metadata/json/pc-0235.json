@@ -1,0 +1,24 @@
+{
+  "id": "pc-0235",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Family/Objects/Family Trees/family with 2 children",
+  "original_format": "TIFF",
+  "category": "Family",
+  "subject": "Family with 2 children",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Family/Objects/Family Trees/family with 2 children.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 996,
+  "height": 420,
+  "png": "images/png/pc-0235.png",
+  "thumbnail": "images/thumb/pc-0235.png",
+  "original": "images/original/pc-0235.tif"
+}

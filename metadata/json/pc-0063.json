@@ -1,0 +1,24 @@
+{
+  "id": "pc-0063",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Agriculture&village/flower -  carnation",
+  "original_format": "TIFF",
+  "category": "Agriculture&village",
+  "subject": "Flower -  carnation",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Agriculture&village/flower -  carnation.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 290,
+  "height": 482,
+  "png": "images/png/pc-0063.png",
+  "thumbnail": "images/thumb/pc-0063.png",
+  "original": "images/original/pc-0063.tif"
+}

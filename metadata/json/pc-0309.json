@@ -1,0 +1,24 @@
+{
+  "id": "pc-0309",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Food_Shopping/Objects/Utensils_Containers/small bowl",
+  "original_format": "TIFF",
+  "category": "Food and shopping",
+  "subject": "Small bowl",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Food_Shopping/Objects/Utensils_Containers/small bowl.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "",
+  "width": 72,
+  "height": 67,
+  "png": "images/png/pc-0309.png",
+  "thumbnail": "images/thumb/pc-0309.png",
+  "original": "images/original/pc-0309.tif"
+}

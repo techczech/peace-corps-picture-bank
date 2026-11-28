@@ -1,0 +1,24 @@
+{
+  "id": "pc-0326",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Food_Shopping/Objects/various food items",
+  "original_format": "TIFF",
+  "category": "Food and shopping",
+  "subject": "Various food items",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Food_Shopping/Objects/various food items.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 1344,
+  "height": 1292,
+  "png": "images/png/pc-0326.png",
+  "thumbnail": "images/thumb/pc-0326.png",
+  "original": "images/original/pc-0326.tif"
+}

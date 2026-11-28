@@ -1,0 +1,24 @@
+{
+  "id": "pc-0256",
+  "disc": "LCRK CD",
+  "original_path": "3. PICTURE BANK/Picture Bank (full)/1 Competency_Topic Pictures/Food_Shopping/Buying food & Shopping/at pastry shop",
+  "original_format": "TIFF",
+  "category": "Food and shopping",
+  "subject": "At pastry shop",
+  "source_country": "",
+  "source_kit": "Language and Cross-Cultural Resource Kit",
+  "duplicates": [
+    {
+      "disc": "Pictures - Language",
+      "path": "1 Competency_Topic Pictures/Food_Shopping/Buying food & Shopping/at pastry shop.TIF",
+      "format": "TIF",
+      "match": "Exact decoded-pixel match"
+    }
+  ],
+  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "width": 928,
+  "height": 1120,
+  "png": "images/png/pc-0256.png",
+  "thumbnail": "images/thumb/pc-0256.png",
+  "original": "images/original/pc-0256.tif"
+}
