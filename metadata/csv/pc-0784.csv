@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0784,Pictures - Language,2 Grammar_Reference Pictures/Verbs/expressing surprise.TIF,TIFF,Verbs,Expressing surprise,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,768,634,images/png/pc-0784.png,images/thumb/pc-0784.png,images/original/pc-0784.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0784,Pictures - Language,2 Grammar_Reference Pictures/Verbs/expressing surprise.TIF,TIFF,Verbs,Expressing surprise,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,768,634,images/png/pc-0784.png,images/thumb/pc-0784.png,images/original/pc-0784.tif,Fine open line work,0.0652

@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Health and medicine",
   "subject": "Toothache",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Jim, Anna or Jana from the Czech textbook, in the illness and doctor illustrations.",
   "width": 569,
   "height": 449,
   "png": "images/png/pc-0381.png",
   "thumbnail": "images/thumb/pc-0381.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Fine open line work",
+  "style_outlier_score": 0.484
 }

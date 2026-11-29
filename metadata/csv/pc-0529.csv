@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0529,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/into/into Prague.PCT,PICT,Prepositions,Into Prague,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,232,193,images/png/pc-0529.png,images/thumb/pc-0529.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0529,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/into/into Prague.PCT,PICT,Prepositions,Into Prague,Czech Republic,Pictures - Language,[],PNG recovered from the QuickDraw PICT file. Sign “PRAHA” and the source title Into Prague.,232,193,images/png/pc-0529.png,images/thumb/pc-0529.png,,"Sparse, crisp contours",0.8558

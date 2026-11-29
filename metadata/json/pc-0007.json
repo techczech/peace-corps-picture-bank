@@ -20,5 +20,7 @@
   "height": 1865,
   "png": "images/png/pc-0007.png",
   "thumbnail": "images/thumb/pc-0007.png",
-  "original": "images/original/pc-0007.tif"
+  "original": "images/original/pc-0007.tif",
+  "style_cluster": "Faint, fragmented scans",
+  "style_outlier_score": 0.9057
 }

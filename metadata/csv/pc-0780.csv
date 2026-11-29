@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0780,Pictures - Language,2 Grammar_Reference Pictures/Verbs/expressing condolences.TIF,TIFF,Verbs,Expressing condolences,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,814,664,images/png/pc-0780.png,images/thumb/pc-0780.png,images/original/pc-0780.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0780,Pictures - Language,2 Grammar_Reference Pictures/Verbs/expressing condolences.TIF,TIFF,Verbs,Expressing condolences,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,814,664,images/png/pc-0780.png,images/thumb/pc-0780.png,images/original/pc-0780.tif,"Thin, even contours",0.5645

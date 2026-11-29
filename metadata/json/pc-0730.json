@@ -13,5 +13,7 @@
   "height": 473,
   "png": "images/png/pc-0730.png",
   "thumbnail": "images/thumb/pc-0730.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.2607
 }

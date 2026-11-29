@@ -20,5 +20,7 @@
   "height": 981,
   "png": "images/png/pc-0671.png",
   "thumbnail": "images/thumb/pc-0671.png",
-  "original": "images/original/pc-0671.tif"
+  "original": "images/original/pc-0671.tif",
+  "style_cluster": "Bold hand-drawn lines",
+  "style_outlier_score": 0.8904
 }

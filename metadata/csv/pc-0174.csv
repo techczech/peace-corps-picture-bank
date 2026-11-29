@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0174,Pictures - Language,1 Competency_Topic Pictures/Community_Leisure time_Sports/Activities/Swimming.PCT,PICT,Leisure and sport,Swimming,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,605,481,images/png/pc-0174.png,images/thumb/pc-0174.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0174,Pictures - Language,1 Competency_Topic Pictures/Community_Leisure time_Sports/Activities/Swimming.PCT,PICT,Leisure and sport,Swimming,Czech Republic,Pictures - Language,[],PNG recovered from the QuickDraw PICT file. Visually matched to the same artwork in the textbook Česky s Jimem a Annou (image118.png).,605,481,images/png/pc-0174.png,images/thumb/pc-0174.png,,"Thin, even contours",0.4993

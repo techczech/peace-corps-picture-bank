@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Accommodation / Home / Buildings",
   "subject": "Kitchen- CZ",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. “CZ” in the source filename Kitchen- CZ.PCT.",
   "width": 617,
   "height": 489,
   "png": "images/png/pc-0014.png",
   "thumbnail": "images/thumb/pc-0014.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.1068
 }

@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0644,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Objects/clock dials to fill in.TIF,TIFF,Time and weather,Clock dials to fill in,,Pictures - Language,[],,1648,2718,images/png/pc-0644.png,images/thumb/pc-0644.png,images/original/pc-0644.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0644,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Objects/clock dials to fill in.TIF,TIFF,Time and weather,Clock dials to fill in,,Pictures - Language,[],,1648,2718,images/png/pc-0644.png,images/thumb/pc-0644.png,images/original/pc-0644.tif,"Thin, even contours",0.9459

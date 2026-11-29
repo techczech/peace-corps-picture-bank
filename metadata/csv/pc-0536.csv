@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0536,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/by_near/near Honza.PCT,PICT,Prepositions,Near Honza,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,194,143,images/png/pc-0536.png,images/thumb/pc-0536.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0536,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/by_near/near Honza.PCT,PICT,Prepositions,Near Honza,Czech Republic,Pictures - Language,[],PNG recovered from the QuickDraw PICT file. Visible Czech words or place names in the Prepositions PICT series.,194,143,images/png/pc-0536.png,images/thumb/pc-0536.png,,Bold hand-drawn lines,0.7365

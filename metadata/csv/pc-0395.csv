@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0395,Pictures - Language,1 Competency_Topic Pictures/Literacy/Activities/homework.TIF,TIFF,Literacy,Homework,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,1652,1304,images/png/pc-0395.png,images/thumb/pc-0395.png,images/original/pc-0395.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0395,Pictures - Language,1 Competency_Topic Pictures/Literacy/Activities/homework.TIF,TIFF,Literacy,Homework,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,1652,1304,images/png/pc-0395.png,images/thumb/pc-0395.png,images/original/pc-0395.tif,"Light, broken strokes",0.5867

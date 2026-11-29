@@ -13,5 +13,7 @@
   "height": 890,
   "png": "images/png/pc-0583.png",
   "thumbnail": "images/thumb/pc-0583.png",
-  "original": "images/original/pc-0583.tif"
+  "original": "images/original/pc-0583.tif",
+  "style_cluster": "Fine open line work",
+  "style_outlier_score": 0.2178
 }

@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0791,Pictures - Language,2 Grammar_Reference Pictures/Verbs/getting someone's attention.TIF,TIFF,Verbs,Getting someone's attention,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,804,626,images/png/pc-0791.png,images/thumb/pc-0791.png,images/original/pc-0791.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0791,Pictures - Language,2 Grammar_Reference Pictures/Verbs/getting someone's attention.TIF,TIFF,Verbs,Getting someone's attention,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,804,626,images/png/pc-0791.png,images/thumb/pc-0791.png,images/original/pc-0791.tif,Fine open line work,0.6019

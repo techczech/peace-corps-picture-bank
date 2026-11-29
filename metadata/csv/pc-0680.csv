@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0680,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Dialogs/Asking the Time/What time is it_.PCT,PICT,Time and weather,What time is it,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,611,497,images/png/pc-0680.png,images/thumb/pc-0680.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0680,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Dialogs/Asking the Time/What time is it_.PCT,PICT,Time and weather,What time is it,Czech Republic,Pictures - Language,[],PNG recovered from the QuickDraw PICT file. Anna Brown in the two-part Asking the Time dialogue.,611,497,images/png/pc-0680.png,images/thumb/pc-0680.png,,"Dense, crisp scenes",0.2302

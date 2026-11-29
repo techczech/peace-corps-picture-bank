@@ -13,5 +13,7 @@
   "height": 429,
   "png": "images/png/pc-0105.png",
   "thumbnail": "images/thumb/pc-0105.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Dense, crisp scenes",
+  "style_outlier_score": 0.982
 }

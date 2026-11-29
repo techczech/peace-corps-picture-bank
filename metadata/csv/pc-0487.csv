@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0487,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/from_away from/(away) from.PCT,PICT,Prepositions,(away) from,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,518,194,images/png/pc-0487.png,images/thumb/pc-0487.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0487,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/from_away from/(away) from.PCT,PICT,Prepositions,(away) from,Czech Republic,Pictures - Language,[],"PNG recovered from the QuickDraw PICT file. Same source-disc PICT preposition series as the captioned Czech drawings (e.g. pc-0499, pc-0506, pc-0537).",518,194,images/png/pc-0487.png,images/thumb/pc-0487.png,,Fine open line work,0.8017

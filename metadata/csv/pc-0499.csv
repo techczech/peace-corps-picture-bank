@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0499,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/behind_beyond__for/beyond Prague.PCT,PICT,Prepositions,Beyond Prague,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,427,223,images/png/pc-0499.png,images/thumb/pc-0499.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0499,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/behind_beyond__for/beyond Prague.PCT,PICT,Prepositions,Beyond Prague,Czech Republic,Pictures - Language,[],PNG recovered from the QuickDraw PICT file. Sign “PRAHA” and the source title Beyond Prague.,427,223,images/png/pc-0499.png,images/thumb/pc-0499.png,,Fine open line work,0.6006

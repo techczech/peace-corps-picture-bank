@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Greetings and introductions",
   "subject": "This is the bathroom",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Returning Czech textbook characters in the introductions and Host Family dialogue panels.",
   "width": 611,
   "height": 483,
   "png": "images/png/pc-0477.png",
   "thumbnail": "images/thumb/pc-0477.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.2011
 }

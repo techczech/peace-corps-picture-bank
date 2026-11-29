@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0488,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/infront of_before/A is before B.PCT,PICT,Prepositions,A is before B,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,61,146,images/png/pc-0488.png,images/thumb/pc-0488.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0488,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/infront of_before/A is before B.PCT,PICT,Prepositions,A is before B,Czech Republic,Pictures - Language,[],"PNG recovered from the QuickDraw PICT file. Same source-disc PICT preposition series as the captioned Czech drawings (e.g. pc-0499, pc-0506, pc-0537).",61,146,images/png/pc-0488.png,images/thumb/pc-0488.png,,Thick graphic outlines,0.9626

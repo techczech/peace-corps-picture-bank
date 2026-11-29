@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Prepositions",
   "subject": "Beyond Prague",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Sign “PRAHA” and the source title Beyond Prague.",
   "width": 427,
   "height": 223,
   "png": "images/png/pc-0499.png",
   "thumbnail": "images/thumb/pc-0499.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Fine open line work",
+  "style_outlier_score": 0.6006
 }

@@ -5,7 +5,7 @@
   "original_format": "PICT",
   "category": "Food and shopping",
   "subject": "2 Here're Your Rolls",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
   "notes": "Matched to artwork in the Czech Peace Corps textbook Česky s Jimem a Annou (image80.png). PNG recovered from the QuickDraw PICT file.",
@@ -13,5 +13,7 @@
   "height": 496,
   "png": "images/png/pc-0248.png",
   "thumbnail": "images/thumb/pc-0248.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.3065
 }

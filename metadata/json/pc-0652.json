@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Time and weather",
   "subject": "Evening Sunset",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Visually matched to the same artwork in the textbook Česky s Jimem a Annou (image5.png).",
   "width": 587,
   "height": 205,
   "png": "images/png/pc-0652.png",
   "thumbnail": "images/thumb/pc-0652.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Thin, even contours",
+  "style_outlier_score": 0.9931
 }

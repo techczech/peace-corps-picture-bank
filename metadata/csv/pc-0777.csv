@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0777,Pictures - Language,2 Grammar_Reference Pictures/Verbs/encouraging.TIF,TIFF,Verbs,Encouraging,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,806,638,images/png/pc-0777.png,images/thumb/pc-0777.png,images/original/pc-0777.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0777,Pictures - Language,2 Grammar_Reference Pictures/Verbs/encouraging.TIF,TIFF,Verbs,Encouraging,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,806,638,images/png/pc-0777.png,images/thumb/pc-0777.png,images/original/pc-0777.tif,"Thin, even contours",0.5603

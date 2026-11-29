@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Family",
   "subject": "Would You Like Some More",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Anna, Jim and their host family in dialogue panels, including the Eat with Host Family series.",
   "width": 620,
   "height": 495,
   "png": "images/png/pc-0246.png",
   "thumbnail": "images/thumb/pc-0246.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.3329
 }

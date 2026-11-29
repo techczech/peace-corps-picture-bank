@@ -5,7 +5,7 @@
   "original_format": "TIFF",
   "category": "Clothing",
   "subject": "Man buying jacket 2",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Language and Cross-Cultural Resource Kit",
   "duplicates": [
     {
@@ -15,10 +15,12 @@
       "match": "Exact decoded-pixel match"
     }
   ],
-  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "notes": "The TIFF download preserves the image pixels with application metadata removed. Visually matched to the same artwork in the textbook Česky s Jimem a Annou (image284.png).",
   "width": 717,
   "height": 573,
   "png": "images/png/pc-0096.png",
   "thumbnail": "images/thumb/pc-0096.png",
-  "original": "images/original/pc-0096.tif"
+  "original": "images/original/pc-0096.tif",
+  "style_cluster": "Thin, even contours",
+  "style_outlier_score": 0.5548
 }

@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0075,Pictures - Language,1 Competency_Topic Pictures/Clothing/Objects/Blouse.PCT,PICT,Clothing,Blouse,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,342,358,images/png/pc-0075.png,images/thumb/pc-0075.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0075,Pictures - Language,1 Competency_Topic Pictures/Clothing/Objects/Blouse.PCT,PICT,Clothing,Blouse,Czech Republic,Pictures - Language,[],PNG recovered from the QuickDraw PICT file. Visually matched to the same artwork in the textbook Česky s Jimem a Annou (image278.png).,342,358,images/png/pc-0075.png,images/thumb/pc-0075.png,,"Sparse, crisp contours",0.5354

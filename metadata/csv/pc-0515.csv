@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0515,Pictures - Language,"2 Grammar_Reference Pictures/Prepositions/household objects (on,above).TIF",TIFF,Prepositions,"Household objects (on,above)",,Pictures - Language,[],,2936,3959,images/png/pc-0515.png,images/thumb/pc-0515.png,images/original/pc-0515.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0515,Pictures - Language,"2 Grammar_Reference Pictures/Prepositions/household objects (on,above).TIF",TIFF,Prepositions,"Household objects (on,above)",,Pictures - Language,[],,2936,3959,images/png/pc-0515.png,images/thumb/pc-0515.png,images/original/pc-0515.tif,"Faint, fragmented scans",0.9376

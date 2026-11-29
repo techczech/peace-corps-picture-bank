@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0679,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Times of Day/week.TIF,TIFF,Time and weather,Week,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,744,579,images/png/pc-0679.png,images/thumb/pc-0679.png,images/original/pc-0679.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0679,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Times of Day/week.TIF,TIFF,Time and weather,Week,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,744,579,images/png/pc-0679.png,images/thumb/pc-0679.png,images/original/pc-0679.tif,"Thin, even contours",0.7628

@@ -131,6 +131,8 @@ async function openRecord(card) {
     field('Original path', record.original_path)
     field('Original format', record.original_format)
     field('Source country', record.source_country || 'Unspecified')
+    if (record.style_cluster) field('Style cluster', record.style_cluster)
+    if (Number.isFinite(record.style_outlier_score)) field('Style outlier score', `${record.style_outlier_score.toFixed(4)} / 1`)
     field('Source kit', record.source_kit)
     field('PNG dimensions', `${record.width} × ${record.height} px`)
     if (record.duplicates.length) {

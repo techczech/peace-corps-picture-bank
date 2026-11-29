@@ -5,13 +5,15 @@
   "original_format": "TIFF",
   "category": "Greetings and introductions",
   "subject": "Grammar flower",
-  "source_country": "",
+  "source_country": "Central Asia (country unknown)",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "notes": "The TIFF download preserves the image pixels with application metadata removed. Cyrillic text in a Central Asian language. The original path gives no country.",
   "width": 1356,
   "height": 1005,
   "png": "images/png/pc-0333.png",
   "thumbnail": "images/thumb/pc-0333.png",
-  "original": "images/original/pc-0333.tif"
+  "original": "images/original/pc-0333.tif",
+  "style_cluster": "Thin, even contours",
+  "style_outlier_score": 0.2538
 }

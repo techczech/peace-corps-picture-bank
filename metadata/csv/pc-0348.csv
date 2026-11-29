@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0348,Pictures - Language,1 Competency_Topic Pictures/Health and Safety_Medical/Portraits of people/different illnesses.TIF,TIFF,Health and medicine,Different illnesses,,Pictures - Language,[],,2963,2405,images/png/pc-0348.png,images/thumb/pc-0348.png,images/original/pc-0348.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0348,Pictures - Language,1 Competency_Topic Pictures/Health and Safety_Medical/Portraits of people/different illnesses.TIF,TIFF,Health and medicine,Different illnesses,,Pictures - Language,[],,2963,2405,images/png/pc-0348.png,images/thumb/pc-0348.png,images/original/pc-0348.tif,Fine open line work,0.6519

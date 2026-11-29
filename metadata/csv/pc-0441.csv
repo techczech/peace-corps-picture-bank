@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0441,Pictures - Language,2 Grammar_Reference Pictures/Numerals/one red pepper.TIF,TIFF,Numerals,One red pepper,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,96,117,images/png/pc-0441.png,images/thumb/pc-0441.png,images/original/pc-0441.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0441,Pictures - Language,2 Grammar_Reference Pictures/Numerals/one red pepper.TIF,TIFF,Numerals,One red pepper,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,96,117,images/png/pc-0441.png,images/thumb/pc-0441.png,images/original/pc-0441.tif,Thick graphic outlines,0.7198

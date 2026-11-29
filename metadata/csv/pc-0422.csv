@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0422,Pictures - Language,1 Competency_Topic Pictures/Miscellaneous/hoe.TIF,TIFF,Miscellaneous,Hoe,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,650,416,images/png/pc-0422.png,images/thumb/pc-0422.png,images/original/pc-0422.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0422,Pictures - Language,1 Competency_Topic Pictures/Miscellaneous/hoe.TIF,TIFF,Miscellaneous,Hoe,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,650,416,images/png/pc-0422.png,images/thumb/pc-0422.png,images/original/pc-0422.tif,Bold hand-drawn lines,0.8141

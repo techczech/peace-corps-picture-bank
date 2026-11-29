@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Prepositions",
   "subject": "Near Honza",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Visible Czech words or place names in the Prepositions PICT series.",
   "width": 194,
   "height": 143,
   "png": "images/png/pc-0536.png",
   "thumbnail": "images/thumb/pc-0536.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Bold hand-drawn lines",
+  "style_outlier_score": 0.7365
 }

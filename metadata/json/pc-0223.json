@@ -20,5 +20,7 @@
   "height": 588,
   "png": "images/png/pc-0223.png",
   "thumbnail": "images/thumb/pc-0223.png",
-  "original": "images/original/pc-0223.tif"
+  "original": "images/original/pc-0223.tif",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.1387
 }

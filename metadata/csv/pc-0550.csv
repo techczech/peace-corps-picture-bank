@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0550,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/onto/on the table.PCT,PICT,Prepositions,On the table,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,325,306,images/png/pc-0550.png,images/thumb/pc-0550.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0550,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/onto/on the table.PCT,PICT,Prepositions,On the table,Czech Republic,Pictures - Language,[],PNG recovered from the QuickDraw PICT file. Visible Czech words or place names in the Prepositions PICT series.,325,306,images/png/pc-0550.png,images/thumb/pc-0550.png,,"Sparse, crisp contours",0.6297

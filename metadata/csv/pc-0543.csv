@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0543,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/next to/next to the house.PCT,PICT,Prepositions,Next to the house,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,176,130,images/png/pc-0543.png,images/thumb/pc-0543.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0543,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/next to/next to the house.PCT,PICT,Prepositions,Next to the house,Czech Republic,Pictures - Language,[],"PNG recovered from the QuickDraw PICT file. Same source-disc PICT preposition series as the captioned Czech drawings (e.g. pc-0499, pc-0506, pc-0537).",176,130,images/png/pc-0543.png,images/thumb/pc-0543.png,,Bold hand-drawn lines,0.6477

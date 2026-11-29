@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Time and weather",
   "subject": "Winter",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Companion panel in the Czech textbook weather series, with matching thermometer and illustration layout.",
   "width": 609,
   "height": 481,
   "png": "images/png/pc-0684.png",
   "thumbnail": "images/thumb/pc-0684.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Light, broken strokes",
+  "style_outlier_score": 0.8544
 }

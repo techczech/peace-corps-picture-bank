@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Health and medicine",
   "subject": "I think I got cold",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Jim, Anna or Jana from the Czech textbook, in the illness and doctor illustrations.",
   "width": 629,
   "height": 487,
   "png": "images/png/pc-0354.png",
   "thumbnail": "images/thumb/pc-0354.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.3578
 }

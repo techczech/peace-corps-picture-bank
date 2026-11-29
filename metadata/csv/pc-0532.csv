@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0532,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/into/into the nose.PCT,PICT,Prepositions,Into the nose,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,485,241,images/png/pc-0532.png,images/thumb/pc-0532.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0532,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/into/into the nose.PCT,PICT,Prepositions,Into the nose,Czech Republic,Pictures - Language,[],"PNG recovered from the QuickDraw PICT file. Same source-disc PICT preposition series as the captioned Czech drawings (e.g. pc-0499, pc-0506, pc-0537).",485,241,images/png/pc-0532.png,images/thumb/pc-0532.png,,Fine open line work,0.5368

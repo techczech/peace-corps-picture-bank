@@ -5,13 +5,15 @@
   "original_format": "TIFF",
   "category": "Time and weather",
   "subject": "Schedule",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "notes": "The TIFF download preserves the image pixels with application metadata removed. Visually matched to the same artwork in the textbook Česky s Jimem a Annou (image142.png).",
   "width": 788,
   "height": 650,
   "png": "images/png/pc-0659.png",
   "thumbnail": "images/thumb/pc-0659.png",
-  "original": "images/original/pc-0659.tif"
+  "original": "images/original/pc-0659.tif",
+  "style_cluster": "Thin, even contours",
+  "style_outlier_score": 0.5811
 }

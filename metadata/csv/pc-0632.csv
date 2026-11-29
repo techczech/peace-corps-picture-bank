@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0632,Pictures - Language,2 Grammar_Reference Pictures/Pronouns/It.TIF,TIFF,Pronouns,It,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,126,167,images/png/pc-0632.png,images/thumb/pc-0632.png,images/original/pc-0632.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0632,Pictures - Language,2 Grammar_Reference Pictures/Pronouns/It.TIF,TIFF,Pronouns,It,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,126,167,images/png/pc-0632.png,images/thumb/pc-0632.png,images/original/pc-0632.tif,Bold hand-drawn lines,0.7018

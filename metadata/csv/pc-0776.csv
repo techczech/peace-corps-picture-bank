@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0776,Pictures - Language,2 Grammar_Reference Pictures/Verbs/driving a car 3.TIF,TIFF,Verbs,Driving a car 3,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,810,656,images/png/pc-0776.png,images/thumb/pc-0776.png,images/original/pc-0776.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0776,Pictures - Language,2 Grammar_Reference Pictures/Verbs/driving a car 3.TIF,TIFF,Verbs,Driving a car 3,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,810,656,images/png/pc-0776.png,images/thumb/pc-0776.png,images/original/pc-0776.tif,Fine open line work,0.6865

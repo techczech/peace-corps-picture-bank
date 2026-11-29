@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Daily routines",
   "subject": "Talking in the street",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Recurring Czech textbook characters in the Talking with Friend series.",
   "width": 627,
   "height": 492,
   "png": "images/png/pc-0208.png",
   "thumbnail": "images/thumb/pc-0208.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.025
 }

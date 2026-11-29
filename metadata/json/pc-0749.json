@@ -13,5 +13,7 @@
   "height": 661,
   "png": "images/png/pc-0749.png",
   "thumbnail": "images/thumb/pc-0749.png",
-  "original": "images/original/pc-0749.tif"
+  "original": "images/original/pc-0749.tif",
+  "style_cluster": "Thin, even contours",
+  "style_outlier_score": 0.4619
 }

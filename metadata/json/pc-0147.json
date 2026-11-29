@@ -5,7 +5,7 @@
   "original_format": "PICT",
   "category": "Leisure and sport",
   "subject": "Biking",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
   "notes": "Matched to artwork in the Czech Peace Corps textbook Česky s Jimem a Annou (image131.png, image135.png, image205.png, image209.png, image225.png). PNG recovered from the QuickDraw PICT file.",
@@ -13,5 +13,7 @@
   "height": 469,
   "png": "images/png/pc-0147.png",
   "thumbnail": "images/thumb/pc-0147.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.2108
 }

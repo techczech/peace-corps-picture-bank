@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0545,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/objects in household (next to).TIF,TIFF,Prepositions,Objects in household (next to),,Pictures - Language,[],,1648,3709,images/png/pc-0545.png,images/thumb/pc-0545.png,images/original/pc-0545.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0545,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/objects in household (next to).TIF,TIFF,Prepositions,Objects in household (next to),,Pictures - Language,[],,1648,3709,images/png/pc-0545.png,images/thumb/pc-0545.png,images/original/pc-0545.tif,"Faint, fragmented scans",0.871

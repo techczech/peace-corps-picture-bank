@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0657,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Seasons_Weather/rainbow.TIF,TIFF,Time and weather,Rainbow,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,756,556,images/png/pc-0657.png,images/thumb/pc-0657.png,images/original/pc-0657.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0657,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Seasons_Weather/rainbow.TIF,TIFF,Time and weather,Rainbow,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,756,556,images/png/pc-0657.png,images/thumb/pc-0657.png,images/original/pc-0657.tif,Fine open line work,0.43

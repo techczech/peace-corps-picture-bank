@@ -5,13 +5,15 @@
   "original_format": "TIFF",
   "category": "Miscellaneous",
   "subject": "Junk",
-  "source_country": "",
+  "source_country": "Russia (likely)",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "notes": "The TIFF download preserves the image pixels with application metadata removed. Russian text in the illustration. The original path gives no country.",
   "width": 640,
   "height": 615,
   "png": "images/png/pc-0425.png",
   "thumbnail": "images/thumb/pc-0425.png",
-  "original": "images/original/pc-0425.tif"
+  "original": "images/original/pc-0425.tif",
+  "style_cluster": "Fine open line work",
+  "style_outlier_score": 0.4078
 }

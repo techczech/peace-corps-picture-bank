@@ -5,7 +5,7 @@
   "original_format": "PICT",
   "category": "Greetings and introductions",
   "subject": "Hi-man and woman",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
   "notes": "Matched to artwork in the Czech Peace Corps textbook Česky s Jimem a Annou (image1.png). PNG recovered from the QuickDraw PICT file.",
@@ -13,5 +13,7 @@
   "height": 460,
   "png": "images/png/pc-0457.png",
   "thumbnail": "images/thumb/pc-0457.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.3509
 }

@@ -13,5 +13,7 @@
   "height": 52,
   "png": "images/png/pc-0055.png",
   "thumbnail": "images/thumb/pc-0055.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Thick graphic outlines",
+  "style_outlier_score": 0.9958
 }

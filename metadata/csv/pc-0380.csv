@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0380,Pictures - Language,1 Competency_Topic Pictures/Health and Safety_Medical/Objects/thermometer.TIF,TIFF,Health and medicine,Thermometer,,Pictures - Language,[],,1648,3339,images/png/pc-0380.png,images/thumb/pc-0380.png,images/original/pc-0380.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0380,Pictures - Language,1 Competency_Topic Pictures/Health and Safety_Medical/Objects/thermometer.TIF,TIFF,Health and medicine,Thermometer,,Pictures - Language,[],,1648,3339,images/png/pc-0380.png,images/thumb/pc-0380.png,images/original/pc-0380.tif,Fine open line work,0.9431

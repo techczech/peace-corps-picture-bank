@@ -5,13 +5,15 @@
   "original_format": "TIFF",
   "category": "Verbs",
   "subject": "Cooking",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "notes": "The TIFF download preserves the image pixels with application metadata removed. Visually matched to the same artwork in the textbook Česky s Jimem a Annou (image254.png).",
   "width": 812,
   "height": 596,
   "png": "images/png/pc-0771.png",
   "thumbnail": "images/thumb/pc-0771.png",
-  "original": "images/original/pc-0771.tif"
+  "original": "images/original/pc-0771.tif",
+  "style_cluster": "Fine open line work",
+  "style_outlier_score": 0.0416
 }

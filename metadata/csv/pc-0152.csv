@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0152,Pictures - Language,1 Competency_Topic Pictures/Community_Leisure time_Sports/Objects/Cinema/Cinema Seats.PCT,PICT,Leisure and sport,Cinema Seats,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,354,479,images/png/pc-0152.png,images/thumb/pc-0152.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0152,Pictures - Language,1 Competency_Topic Pictures/Community_Leisure time_Sports/Objects/Cinema/Cinema Seats.PCT,PICT,Leisure and sport,Cinema Seats,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,354,479,images/png/pc-0152.png,images/thumb/pc-0152.png,,Mixed line weights,0.3218

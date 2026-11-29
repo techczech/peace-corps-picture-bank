@@ -5,7 +5,7 @@
   "original_format": "PICT",
   "category": "Travel and transport",
   "subject": "Getting On The Bus",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
   "notes": "Matched to artwork in the Czech Peace Corps textbook Česky s Jimem a Annou (image173.png). PNG recovered from the QuickDraw PICT file.",
@@ -13,5 +13,7 @@
   "height": 489,
   "png": "images/png/pc-0717.png",
   "thumbnail": "images/thumb/pc-0717.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Dense, crisp scenes",
+  "style_outlier_score": 0.0444
 }

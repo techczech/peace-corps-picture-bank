@@ -13,5 +13,7 @@
   "height": 554,
   "png": "images/png/pc-0732.png",
   "thumbnail": "images/thumb/pc-0732.png",
-  "original": "images/original/pc-0732.tif"
+  "original": "images/original/pc-0732.tif",
+  "style_cluster": "Light, broken strokes",
+  "style_outlier_score": 0.9653
 }

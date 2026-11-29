@@ -5,7 +5,7 @@
   "original_format": "TIFF",
   "category": "Greetings and introductions",
   "subject": "I don't understand 1",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Language and Cross-Cultural Resource Kit",
   "duplicates": [
     {
@@ -20,5 +20,7 @@
   "height": 594,
   "png": "images/png/pc-0458.png",
   "thumbnail": "images/thumb/pc-0458.png",
-  "original": "images/original/pc-0458.tif"
+  "original": "images/original/pc-0458.tif",
+  "style_cluster": "Fine open line work",
+  "style_outlier_score": 0.301
 }

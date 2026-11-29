@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0804,Pictures - Language,2 Grammar_Reference Pictures/Verbs/make up.TIF,TIFF,Verbs,Make up,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,798,650,images/png/pc-0804.png,images/thumb/pc-0804.png,images/original/pc-0804.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0804,Pictures - Language,2 Grammar_Reference Pictures/Verbs/make up.TIF,TIFF,Verbs,Make up,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,798,650,images/png/pc-0804.png,images/thumb/pc-0804.png,images/original/pc-0804.tif,"Thin, even contours",0.2663

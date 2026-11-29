@@ -1,6 +1,6 @@
 # Peace Corps picture bank
 
-> Line drawings from Peace Corps language-training CD-ROMs from the 1990s.
+> 722 line drawings from Peace Corps language-training CD-ROMs from the 1990s, including artwork from the Czech programme.
 
 - [Collection, provenance and rights](https://github.com/techczech/peace-corps-picture-bank)
 - [Gallery](https://techczech.github.io/peace-corps-picture-bank/)

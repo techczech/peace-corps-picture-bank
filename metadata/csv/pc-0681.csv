@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0681,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Dialogs/Asking the Time/when do you go to bed.TIF,TIFF,Time and weather,When do you go to bed,,Pictures - Language,[],,696,796,images/png/pc-0681.png,images/thumb/pc-0681.png,images/original/pc-0681.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0681,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Dialogs/Asking the Time/when do you go to bed.TIF,TIFF,Time and weather,When do you go to bed,,Pictures - Language,[],,696,796,images/png/pc-0681.png,images/thumb/pc-0681.png,images/original/pc-0681.tif,Mixed line weights,0.2288

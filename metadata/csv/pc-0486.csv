@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0486,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/from_away from/(away) from Monika.PCT,PICT,Prepositions,(away) from Monika,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,336,126,images/png/pc-0486.png,images/thumb/pc-0486.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0486,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/from_away from/(away) from Monika.PCT,PICT,Prepositions,(away) from Monika,Czech Republic,Pictures - Language,[],PNG recovered from the QuickDraw PICT file. Sign “MONIKA”; part of the Czech-labelled Prepositions PICT series.,336,126,images/png/pc-0486.png,images/thumb/pc-0486.png,,"Sparse, crisp contours",0.6879

@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0109,Pictures - Language,1 Competency_Topic Pictures/Clothing/Objects/Skirt.PCT,PICT,Clothing,Skirt,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,256,383,images/png/pc-0109.png,images/thumb/pc-0109.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0109,Pictures - Language,1 Competency_Topic Pictures/Clothing/Objects/Skirt.PCT,PICT,Clothing,Skirt,Czech Republic,Pictures - Language,[],PNG recovered from the QuickDraw PICT file. Visually matched to the same artwork in the textbook Česky s Jimem a Annou (image272.png).,256,383,images/png/pc-0109.png,images/thumb/pc-0109.png,,"Sparse, crisp contours",0.4743

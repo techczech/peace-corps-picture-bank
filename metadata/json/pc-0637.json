@@ -5,13 +5,15 @@
   "original_format": "TIFF",
   "category": "Pronouns",
   "subject": "We - you(pl) pronouns",
-  "source_country": "",
+  "source_country": "East Africa (country unknown)",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "notes": "The TIFF download preserves the image pixels with application metadata removed. Swahili pronouns in the illustration. The original path gives no country.",
   "width": 1216,
   "height": 594,
   "png": "images/png/pc-0637.png",
   "thumbnail": "images/thumb/pc-0637.png",
-  "original": "images/original/pc-0637.tif"
+  "original": "images/original/pc-0637.tif",
+  "style_cluster": "Thin, even contours",
+  "style_outlier_score": 0.6172
 }

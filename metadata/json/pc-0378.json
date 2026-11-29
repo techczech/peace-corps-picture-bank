@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Health and medicine",
   "subject": "Take this to the pharmacy",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Jim, Anna or Jana from the Czech textbook, in the illness and doctor illustrations.",
   "width": 611,
   "height": 481,
   "png": "images/png/pc-0378.png",
   "thumbnail": "images/thumb/pc-0378.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.3079
 }

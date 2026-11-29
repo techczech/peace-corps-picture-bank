@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0450,Pictures - Language,1 Competency_Topic Pictures/Personal-Introduction_Meetings/Good bye.PCT,PICT,Greetings and introductions,Good bye,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,592,476,images/png/pc-0450.png,images/thumb/pc-0450.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0450,Pictures - Language,1 Competency_Topic Pictures/Personal-Introduction_Meetings/Good bye.PCT,PICT,Greetings and introductions,Good bye,Czech Republic,Pictures - Language,[],PNG recovered from the QuickDraw PICT file. Returning Czech textbook characters in the introductions and Host Family dialogue panels.,592,476,images/png/pc-0450.png,images/thumb/pc-0450.png,,Mixed line weights,0.3703

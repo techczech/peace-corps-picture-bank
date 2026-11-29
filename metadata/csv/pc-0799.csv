@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0799,Pictures - Language,2 Grammar_Reference Pictures/Verbs/going up.TIF,TIFF,Verbs,Going up,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,804,660,images/png/pc-0799.png,images/thumb/pc-0799.png,images/original/pc-0799.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0799,Pictures - Language,2 Grammar_Reference Pictures/Verbs/going up.TIF,TIFF,Verbs,Going up,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,804,660,images/png/pc-0799.png,images/thumb/pc-0799.png,images/original/pc-0799.tif,"Thin, even contours",0.9015

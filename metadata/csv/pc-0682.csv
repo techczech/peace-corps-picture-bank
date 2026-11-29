@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0682,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Dialogs/Asking the Time/when do you have breakfast 2.TIF,TIFF,Time and weather,When do you have breakfast 2,,Pictures - Language,[],,868,616,images/png/pc-0682.png,images/thumb/pc-0682.png,images/original/pc-0682.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0682,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Dialogs/Asking the Time/when do you have breakfast 2.TIF,TIFF,Time and weather,When do you have breakfast 2,,Pictures - Language,[],,868,616,images/png/pc-0682.png,images/thumb/pc-0682.png,images/original/pc-0682.tif,Fine open line work,0.57

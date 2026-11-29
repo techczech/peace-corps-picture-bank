@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0789,Pictures - Language,2 Grammar_Reference Pictures/Verbs/fly.TIF,TIFF,Verbs,Fly,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,806,650,images/png/pc-0789.png,images/thumb/pc-0789.png,images/original/pc-0789.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0789,Pictures - Language,2 Grammar_Reference Pictures/Verbs/fly.TIF,TIFF,Verbs,Fly,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,806,650,images/png/pc-0789.png,images/thumb/pc-0789.png,images/original/pc-0789.tif,"Thin, even contours",0.3967

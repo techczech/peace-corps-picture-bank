@@ -5,7 +5,7 @@
   "original_format": "TIFF",
   "category": "Greetings and introductions",
   "subject": "I don't understand 2",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
   "notes": "Matched to artwork in the Czech Peace Corps textbook Česky s Jimem a Annou (image181.png). The TIFF download preserves the image pixels with application metadata removed.",
@@ -13,5 +13,7 @@
   "height": 588,
   "png": "images/png/pc-0459.png",
   "thumbnail": "images/thumb/pc-0459.png",
-  "original": "images/original/pc-0459.tif"
+  "original": "images/original/pc-0459.tif",
+  "style_cluster": "Dense, crisp scenes",
+  "style_outlier_score": 0.2857
 }

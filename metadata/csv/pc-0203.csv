@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0203,Pictures - Language,1 Competency_Topic Pictures/Daily routines/Activities/Student_Trainee/On a date.PCT,PICT,Daily routines,On a date,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,607,433,images/png/pc-0203.png,images/thumb/pc-0203.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0203,Pictures - Language,1 Competency_Topic Pictures/Daily routines/Activities/Student_Trainee/On a date.PCT,PICT,Daily routines,On a date,Czech Republic,Pictures - Language,[],PNG recovered from the QuickDraw PICT file. Companion panel in a source-folder character series with a verified Czech textbook match.,607,433,images/png/pc-0203.png,images/thumb/pc-0203.png,,Fine open line work,0.4452

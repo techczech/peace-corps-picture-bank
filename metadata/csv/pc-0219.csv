@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0219,Pictures - Language,1 Competency_Topic Pictures/Daily routines/Activities/Retired person/Watching TV.PCT,PICT,Daily routines,Watching TV,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,597,484,images/png/pc-0219.png,images/thumb/pc-0219.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0219,Pictures - Language,1 Competency_Topic Pictures/Daily routines/Activities/Retired person/Watching TV.PCT,PICT,Daily routines,Watching TV,Czech Republic,Pictures - Language,[],PNG recovered from the QuickDraw PICT file. Visually matched to the same artwork in the textbook Česky s Jimem a Annou (image122.png).,597,484,images/png/pc-0219.png,images/thumb/pc-0219.png,,Mixed line weights,0.2094

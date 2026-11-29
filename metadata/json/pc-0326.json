@@ -5,7 +5,7 @@
   "original_format": "TIFF",
   "category": "Food and shopping",
   "subject": "Various food items",
-  "source_country": "",
+  "source_country": "Central Asia (country unknown)",
   "source_kit": "Language and Cross-Cultural Resource Kit",
   "duplicates": [
     {
@@ -15,10 +15,12 @@
       "match": "Exact decoded-pixel match"
     }
   ],
-  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "notes": "The TIFF download preserves the image pixels with application metadata removed. Cyrillic text in a Central Asian language. The original path gives no country.",
   "width": 1344,
   "height": 1292,
   "png": "images/png/pc-0326.png",
   "thumbnail": "images/thumb/pc-0326.png",
-  "original": "images/original/pc-0326.tif"
+  "original": "images/original/pc-0326.tif",
+  "style_cluster": "Light, broken strokes",
+  "style_outlier_score": 0.8294
 }

@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Daily routines",
   "subject": "Walking to school",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Visually matched to the same artwork in the textbook Česky s Jimem a Annou (image200.png).",
   "width": 624,
   "height": 479,
   "png": "images/png/pc-0217.png",
   "thumbnail": "images/thumb/pc-0217.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Fine open line work",
+  "style_outlier_score": 0.4383
 }

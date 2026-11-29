@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0773,Pictures - Language,2 Grammar_Reference Pictures/Verbs/crossing the street.TIF,TIFF,Verbs,Crossing the street,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,812,646,images/png/pc-0773.png,images/thumb/pc-0773.png,images/original/pc-0773.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0773,Pictures - Language,2 Grammar_Reference Pictures/Verbs/crossing the street.TIF,TIFF,Verbs,Crossing the street,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,812,646,images/png/pc-0773.png,images/thumb/pc-0773.png,images/original/pc-0773.tif,"Thin, even contours",0.4105

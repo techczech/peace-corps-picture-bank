@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Travel and transport",
   "subject": "Wht tm bus 1 - Anne only",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Visually matched to the same artwork in the textbook Česky s Jimem a Annou (image178.png).",
   "width": 621,
   "height": 491,
   "png": "images/png/pc-0758.png",
   "thumbnail": "images/thumb/pc-0758.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.147
 }

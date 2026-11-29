@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Daily routines",
   "subject": "Walking children to school",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Companion panel in a source-folder character series with a verified Czech textbook match.",
   "width": 599,
   "height": 477,
   "png": "images/png/pc-0216.png",
   "thumbnail": "images/thumb/pc-0216.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.2358
 }

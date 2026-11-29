@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0700,Pictures - Language,1 Competency_Topic Pictures/Travel_Transportation/Objects/City_Town/buildings in a city 2.TIF,TIFF,Travel and transport,Buildings in a city 2,,Pictures - Language,[],,1648,2450,images/png/pc-0700.png,images/thumb/pc-0700.png,images/original/pc-0700.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0700,Pictures - Language,1 Competency_Topic Pictures/Travel_Transportation/Objects/City_Town/buildings in a city 2.TIF,TIFF,Travel and transport,Buildings in a city 2,,Pictures - Language,[],,1648,2450,images/png/pc-0700.png,images/thumb/pc-0700.png,images/original/pc-0700.tif,"Thin, even contours",0.6352

@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Accommodation / Home / Buildings",
   "subject": "This is bathroom",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Anna and Jana in the continuous Discussing Apartment series.",
   "width": 628,
   "height": 491,
   "png": "images/png/pc-0023.png",
   "thumbnail": "images/thumb/pc-0023.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Dense, crisp scenes",
+  "style_outlier_score": 0.0513
 }

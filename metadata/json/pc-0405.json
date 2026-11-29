@@ -5,13 +5,15 @@
   "original_format": "TIFF",
   "category": "Miscellaneous",
   "subject": "Cards",
-  "source_country": "",
+  "source_country": "Russia (likely)",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "notes": "The TIFF download preserves the image pixels with application metadata removed. Russian text in the illustration. The original path gives no country.",
   "width": 1415,
   "height": 1915,
   "png": "images/png/pc-0405.png",
   "thumbnail": "images/thumb/pc-0405.png",
-  "original": "images/original/pc-0405.tif"
+  "original": "images/original/pc-0405.tif",
+  "style_cluster": "Faint, fragmented scans",
+  "style_outlier_score": 0.9612
 }

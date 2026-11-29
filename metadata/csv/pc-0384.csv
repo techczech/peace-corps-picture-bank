@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0384,Pictures - Language,1 Competency_Topic Pictures/Health and Safety_Medical/Objects/Human body/woman - body parts.TIF,TIFF,Health and medicine,Woman - body parts,,Pictures - Language,[],,3195,3638,images/png/pc-0384.png,images/thumb/pc-0384.png,images/original/pc-0384.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0384,Pictures - Language,1 Competency_Topic Pictures/Health and Safety_Medical/Objects/Human body/woman - body parts.TIF,TIFF,Health and medicine,Woman - body parts,,Pictures - Language,[],,3195,3638,images/png/pc-0384.png,images/thumb/pc-0384.png,images/original/pc-0384.tif,"Thin, even contours",0.6976

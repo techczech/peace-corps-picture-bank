@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Prepositions",
   "subject": "Behind the trashcan",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Same source-disc PICT preposition series as the captioned Czech drawings (e.g. pc-0499, pc-0506, pc-0537).",
   "width": 170,
   "height": 159,
   "png": "images/png/pc-0497.png",
   "thumbnail": "images/thumb/pc-0497.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Bold hand-drawn lines",
+  "style_outlier_score": 0.5881
 }

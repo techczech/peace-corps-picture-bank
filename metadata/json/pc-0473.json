@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Greetings and introductions",
   "subject": "So we'll meet at U Orla",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Alternate panel of a scene in the textbook Česky s Jimem a Annou (image238.png).",
   "width": 620,
   "height": 495,
   "png": "images/png/pc-0473.png",
   "thumbnail": "images/thumb/pc-0473.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Dense, crisp scenes",
+  "style_outlier_score": 0.2594
 }

@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Daily routines",
   "subject": "Ironing",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Companion panel in a source-folder character series with a verified Czech textbook match.",
   "width": 585,
   "height": 465,
   "png": "images/png/pc-0201.png",
   "thumbnail": "images/thumb/pc-0201.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Fine open line work",
+  "style_outlier_score": 0.3093
 }

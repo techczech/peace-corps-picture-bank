@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Leisure and sport",
   "subject": "Swimming",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Visually matched to the same artwork in the textbook Česky s Jimem a Annou (image118.png).",
   "width": 605,
   "height": 481,
   "png": "images/png/pc-0174.png",
   "thumbnail": "images/thumb/pc-0174.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Thin, even contours",
+  "style_outlier_score": 0.4993
 }

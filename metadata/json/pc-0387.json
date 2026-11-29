@@ -5,7 +5,7 @@
   "original_format": "PICT",
   "category": "Jim and Anna",
   "subject": "Anne Brown",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
   "notes": "Matched to artwork in the Czech Peace Corps textbook Česky s Jimem a Annou (image23.png, image95.png, image195.png). PNG recovered from the QuickDraw PICT file.",
@@ -13,5 +13,7 @@
   "height": 466,
   "png": "images/png/pc-0387.png",
   "thumbnail": "images/thumb/pc-0387.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Sparse, crisp contours",
+  "style_outlier_score": 0.5201
 }

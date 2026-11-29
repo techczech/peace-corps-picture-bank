@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0678,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Seasons_Weather/weather and dress.2.TIF,TIFF,Time and weather,Weather and dress.2,,Pictures - Language,[],,3166,4298,images/png/pc-0678.png,images/thumb/pc-0678.png,images/original/pc-0678.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0678,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Seasons_Weather/weather and dress.2.TIF,TIFF,Time and weather,Weather and dress.2,,Pictures - Language,[],,3166,4298,images/png/pc-0678.png,images/thumb/pc-0678.png,images/original/pc-0678.tif,"Faint, fragmented scans",0.9556

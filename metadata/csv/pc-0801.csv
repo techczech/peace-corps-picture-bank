@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0801,Pictures - Language,2 Grammar_Reference Pictures/Verbs/he is thinkig of eating.TIF,TIFF,Verbs,He is thinkig of eating,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,986,248,images/png/pc-0801.png,images/thumb/pc-0801.png,images/original/pc-0801.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0801,Pictures - Language,2 Grammar_Reference Pictures/Verbs/he is thinkig of eating.TIF,TIFF,Verbs,He is thinkig of eating,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,986,248,images/png/pc-0801.png,images/thumb/pc-0801.png,images/original/pc-0801.tif,"Thin, even contours",0.5756

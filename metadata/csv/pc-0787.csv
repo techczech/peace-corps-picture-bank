@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0787,Pictures - Language,2 Grammar_Reference Pictures/Verbs/falling.TIF,TIFF,Verbs,Falling,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,800,652,images/png/pc-0787.png,images/thumb/pc-0787.png,images/original/pc-0787.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0787,Pictures - Language,2 Grammar_Reference Pictures/Verbs/falling.TIF,TIFF,Verbs,Falling,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,800,652,images/png/pc-0787.png,images/thumb/pc-0787.png,images/original/pc-0787.tif,Fine open line work,0.3911

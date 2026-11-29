@@ -5,7 +5,7 @@
   "original_format": "PICT",
   "category": "Food and shopping",
   "subject": "This is Milk",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [
     {
@@ -20,5 +20,7 @@
   "height": 496,
   "png": "images/png/pc-0319.png",
   "thumbnail": "images/thumb/pc-0319.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.0374
 }

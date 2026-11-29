@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0370,Pictures - Language,1 Competency_Topic Pictures/Health and Safety_Medical/Portraits of people/sick children.TIF,TIFF,Health and medicine,Sick children,,Pictures - Language,[],,1648,2364,images/png/pc-0370.png,images/thumb/pc-0370.png,images/original/pc-0370.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0370,Pictures - Language,1 Competency_Topic Pictures/Health and Safety_Medical/Portraits of people/sick children.TIF,TIFF,Health and medicine,Sick children,,Pictures - Language,[],,1648,2364,images/png/pc-0370.png,images/thumb/pc-0370.png,images/original/pc-0370.tif,"Thin, even contours",0.5714

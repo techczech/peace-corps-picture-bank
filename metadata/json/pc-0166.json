@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Leisure and sport",
   "subject": "Playing the guitar",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Visually matched to the same artwork in the textbook Česky s Jimem a Annou (image126.png).",
   "width": 565,
   "height": 449,
   "png": "images/png/pc-0166.png",
   "thumbnail": "images/thumb/pc-0166.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.0264
 }

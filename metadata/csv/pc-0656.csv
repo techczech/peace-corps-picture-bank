@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0656,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Times of Day/Morning.PCT,PICT,Time and weather,Morning,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,616,467,images/png/pc-0656.png,images/thumb/pc-0656.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0656,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Times of Day/Morning.PCT,PICT,Time and weather,Morning,Czech Republic,Pictures - Language,[],PNG recovered from the QuickDraw PICT file. Visually matched to the same artwork in the textbook Česky s Jimem a Annou (image3.png).,616,467,images/png/pc-0656.png,images/thumb/pc-0656.png,,Fine open line work,0.3675

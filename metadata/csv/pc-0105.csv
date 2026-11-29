@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0105,Pictures - Language,1 Competency_Topic Pictures/Clothing/Objects/Shirt.PCT,PICT,Clothing,Shirt,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,321,429,images/png/pc-0105.png,images/thumb/pc-0105.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0105,Pictures - Language,1 Competency_Topic Pictures/Clothing/Objects/Shirt.PCT,PICT,Clothing,Shirt,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,321,429,images/png/pc-0105.png,images/thumb/pc-0105.png,,"Dense, crisp scenes",0.982

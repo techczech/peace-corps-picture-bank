@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Travel and transport",
   "subject": "Don't Cross",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Returning Czech textbook characters in the travel and transport dialogue panels.",
   "width": 623,
   "height": 495,
   "png": "images/png/pc-0714.png",
   "thumbnail": "images/thumb/pc-0714.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.0846
 }

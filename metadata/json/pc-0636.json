@@ -5,13 +5,15 @@
   "original_format": "TIFF",
   "category": "Pronouns",
   "subject": "They pronouns",
-  "source_country": "",
+  "source_country": "East Africa (country unknown)",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "The TIFF download preserves the image pixels with application metadata removed.",
+  "notes": "The TIFF download preserves the image pixels with application metadata removed. Swahili pronouns in the illustration. The original path gives no country.",
   "width": 1208,
   "height": 593,
   "png": "images/png/pc-0636.png",
   "thumbnail": "images/thumb/pc-0636.png",
-  "original": "images/original/pc-0636.tif"
+  "original": "images/original/pc-0636.tif",
+  "style_cluster": "Thin, even contours",
+  "style_outlier_score": 0.5534
 }

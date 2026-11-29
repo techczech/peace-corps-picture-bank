@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0667,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Dialogs/Asking the Time/talking about shedule.TIF,TIFF,Time and weather,Talking about shedule,,Pictures - Language,[],,990,366,images/png/pc-0667.png,images/thumb/pc-0667.png,images/original/pc-0667.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0667,Pictures - Language,1 Competency_Topic Pictures/Time_Weather/Dialogs/Asking the Time/talking about shedule.TIF,TIFF,Time and weather,Talking about shedule,,Pictures - Language,[],,990,366,images/png/pc-0667.png,images/thumb/pc-0667.png,images/original/pc-0667.tif,"Light, broken strokes",0.6546

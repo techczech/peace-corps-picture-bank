@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0542,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/next to/next to the bottle.PCT,PICT,Prepositions,Next to the bottle,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,214,184,images/png/pc-0542.png,images/thumb/pc-0542.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0542,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/next to/next to the bottle.PCT,PICT,Prepositions,Next to the bottle,Czech Republic,Pictures - Language,[],PNG recovered from the QuickDraw PICT file. Visible Czech words or place names in the Prepositions PICT series.,214,184,images/png/pc-0542.png,images/thumb/pc-0542.png,,Bold hand-drawn lines,0.7295

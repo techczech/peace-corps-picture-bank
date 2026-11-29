@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0411,Pictures - Language,1 Competency_Topic Pictures/Miscellaneous/cup loaf bed shoe.TIF,TIFF,Miscellaneous,Cup loaf bed shoe,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,1312,307,images/png/pc-0411.png,images/thumb/pc-0411.png,images/original/pc-0411.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0411,Pictures - Language,1 Competency_Topic Pictures/Miscellaneous/cup loaf bed shoe.TIF,TIFF,Miscellaneous,Cup loaf bed shoe,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,1312,307,images/png/pc-0411.png,images/thumb/pc-0411.png,images/original/pc-0411.tif,"Thin, even contours",0.699

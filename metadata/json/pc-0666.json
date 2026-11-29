@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Time and weather",
   "subject": "Sunny Beach",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Visually matched to the same artwork in the textbook Česky s Jimem a Annou (image219.png).",
   "width": 496,
   "height": 480,
   "png": "images/png/pc-0666.png",
   "thumbnail": "images/thumb/pc-0666.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Mixed line weights",
+  "style_outlier_score": 0.0915
 }

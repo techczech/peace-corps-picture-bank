@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0173,Pictures - Language,1 Competency_Topic Pictures/Community_Leisure time_Sports/Activities/Skiing.PCT,PICT,Leisure and sport,Skiing,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,589,477,images/png/pc-0173.png,images/thumb/pc-0173.png,
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0173,Pictures - Language,1 Competency_Topic Pictures/Community_Leisure time_Sports/Activities/Skiing.PCT,PICT,Leisure and sport,Skiing,,Pictures - Language,[],PNG recovered from the QuickDraw PICT file.,589,477,images/png/pc-0173.png,images/thumb/pc-0173.png,,Fine open line work,0.5492

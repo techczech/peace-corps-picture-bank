@@ -5,7 +5,7 @@
   "original_format": "PICT",
   "category": "Daily routines",
   "subject": "Fell asleep",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
   "notes": "Matched to artwork in the Czech Peace Corps textbook Česky s Jimem a Annou (image6.png, image125.png). PNG recovered from the QuickDraw PICT file.",
@@ -13,5 +13,7 @@
   "height": 427,
   "png": "images/png/pc-0193.png",
   "thumbnail": "images/thumb/pc-0193.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Fine open line work",
+  "style_outlier_score": 0.4951
 }

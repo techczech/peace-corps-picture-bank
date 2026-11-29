@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0595,Pictures - Language,"1 Competency_Topic Pictures/Professional-Office,School/Occupations/hunter.TIF",TIFF,Work and school,Hunter,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,736,640,images/png/pc-0595.png,images/thumb/pc-0595.png,images/original/pc-0595.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0595,Pictures - Language,"1 Competency_Topic Pictures/Professional-Office,School/Occupations/hunter.TIF",TIFF,Work and school,Hunter,,Pictures - Language,[],The TIFF download preserves the image pixels with application metadata removed.,736,640,images/png/pc-0595.png,images/thumb/pc-0595.png,images/original/pc-0595.tif,Fine open line work,0.1678

@@ -20,5 +20,7 @@
   "height": 1032,
   "png": "images/png/pc-0288.png",
   "thumbnail": "images/thumb/pc-0288.png",
-  "original": "images/original/pc-0288.tif"
+  "original": "images/original/pc-0288.tif",
+  "style_cluster": "Light, broken strokes",
+  "style_outlier_score": 0.613
 }

@@ -1,2 +1,2 @@
-id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original
-pc-0492,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/ball and box prepositions.TIF,TIFF,Prepositions,Ball and box prepositions,,Pictures - Language,[],,1648,4239,images/png/pc-0492.png,images/thumb/pc-0492.png,images/original/pc-0492.tif
+id,disc,original_path,original_format,category,subject,source_country,source_kit,duplicates,notes,width,height,png,thumbnail,original,style_cluster,style_outlier_score
+pc-0492,Pictures - Language,2 Grammar_Reference Pictures/Prepositions/ball and box prepositions.TIF,TIFF,Prepositions,Ball and box prepositions,,Pictures - Language,[],,1648,4239,images/png/pc-0492.png,images/thumb/pc-0492.png,images/original/pc-0492.tif,"Faint, fragmented scans",0.9972

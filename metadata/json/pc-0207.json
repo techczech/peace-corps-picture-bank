@@ -5,13 +5,15 @@
   "original_format": "PICT",
   "category": "Daily routines",
   "subject": "Talking about taking pictures",
-  "source_country": "",
+  "source_country": "Czech Republic",
   "source_kit": "Pictures - Language",
   "duplicates": [],
-  "notes": "PNG recovered from the QuickDraw PICT file.",
+  "notes": "PNG recovered from the QuickDraw PICT file. Recurring Czech textbook characters in the Talking with Friend series.",
   "width": 621,
   "height": 482,
   "png": "images/png/pc-0207.png",
   "thumbnail": "images/thumb/pc-0207.png",
-  "original": ""
+  "original": "",
+  "style_cluster": "Dense, crisp scenes",
+  "style_outlier_score": 0.0347
 }
